@@ -24,9 +24,10 @@ public class Pat1 {
             for (int j = 0;j<x-i;j++) {
                 System.out.print(" ");
             }
-            for (int k = 0;k<x;k++) {
-                System.out.println(i);
+            for (int k = 0;k<=i;k++) {
+                System.out.print(i+" ");
             }
+            System.out.println();
         }
     }
 }
